@@ -1,0 +1,71 @@
+{
+  "theta_offset_deg": 333.5779813275146,
+  "refs": [
+    {
+      "known_deg": 90.0,
+      "measured_raw_deg": 180.0,
+      "wav": "audio/ref_90deg_take1.wav"
+    },
+    {
+      "known_deg": 90.0,
+      "measured_raw_deg": 90.0,
+      "wav": "audio/ref_90deg_take2.wav"
+    },
+    {
+      "known_deg": 90.0,
+      "measured_raw_deg": 315.0,
+      "wav": "audio/ref_90deg_take3.wav"
+    },
+    {
+      "known_deg": 120.0,
+      "measured_raw_deg": 0.0,
+      "wav": "audio/ref_120deg_take1.wav"
+    },
+    {
+      "known_deg": 120.0,
+      "measured_raw_deg": 45.0,
+      "wav": "audio/ref_120deg_take2.wav"
+    },
+    {
+      "known_deg": 120.0,
+      "measured_raw_deg": 270.0,
+      "wav": "audio/ref_120deg_take3.wav"
+    },
+    {
+      "known_deg": 150.0,
+      "measured_raw_deg": 270.0,
+      "wav": "audio/ref_150deg_take1.wav"
+    },
+    {
+      "known_deg": 150.0,
+      "measured_raw_deg": 134.0,
+      "wav": "audio/ref_150deg_take2.wav"
+    },
+    {
+      "known_deg": 180.0,
+      "measured_raw_deg": 180.0,
+      "wav": "audio/ref_180deg_take1.wav"
+    },
+    {
+      "known_deg": 270.0,
+      "measured_raw_deg": 269.0,
+      "wav": "audio/ref_270deg_take1.wav"
+    },
+    {
+      "known_deg": 300.0,
+      "measured_raw_deg": 303.0,
+      "wav": "audio/ref_300deg_take1.wav"
+    },
+    {
+      "known_deg": 300.0,
+      "measured_raw_deg": 1.0,
+      "wav": "audio/ref_300deg_take2.wav"
+    },
+    {
+      "known_deg": 300.0,
+      "measured_raw_deg": 45.0,
+      "wav": "audio/ref_300deg_take3.wav"
+    }
+  ],
+  "notes": "theta_offset_deg is applied as (theta_raw + offset) % 360"
+}

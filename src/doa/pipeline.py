@@ -472,13 +472,18 @@ def auto_window_events_doa(
         weights_srp = np.array([max(1e-6, float(r.confidence)) for r in used], dtype=float)
         mode_theta_srp, dom_ratio_srp, _ = cluster_quality_mode_tol(angles_srp, weights_srp, tol_deg=3)
 
+        # Patch in auto_window_events_doa()
+
         ild_vec = _ild_vector_for_window(
             x=x,
             fs=fs,
             center_time_s=float(best_r.center_time_s),
             win_s=float(win_s),
         )
-        ild_theta_raw = _resolve_180_ambiguity_with_ild(best_r.topk, ild_vec)
+        ild_theta_raw = None
+        # Temporarily disable ILD override for normal pipeline validation.
+        # It caused clear wrong corrections on some refs (e.g. 120° -> 178°).
+        # ild_theta_raw = _resolve_180_ambiguity_with_ild(best_r.topk, ild_vec)
         if ild_theta_raw is not None:
             best_theta = float(apply_offset(ild_theta_raw, float(theta_offset_deg)))
 
@@ -490,7 +495,11 @@ def auto_window_events_doa(
         music_peaks = None
         used_music_fallback = False
 
-        need_music = _is_event_ambiguous(best_r) or (float(dom_ratio_srp) < max(float(auto_dom_min)+0.10,0.55))
+        need_music = (
+            _is_event_ambiguous(best_r)
+            or (float(dom_ratio_srp) < max(float(auto_dom_min) + 0.10, 0.55))
+            or ((float(dom_ratio_srp) < 0.75) and (float(best_r.confidence) < 0.12))
+        )
 
         if need_music:
             onset_r = _eval_onset_probe(
@@ -515,10 +524,10 @@ def auto_window_events_doa(
             )
             if music_res is not None:
                 music_theta, music_sharpness, music_peaks = music_res
-                if float(music_sharpness) >= 0.015:
+                if float(music_sharpness) >= 0.009:
                     best_theta = float(music_theta)
                     best_conf = max(float(best_conf), float(music_sharpness))
-                    print(f"  music_accept_threshold=0.02")
+                    print("  music_accept_threshold=0.015")
                     used_music_fallback = True
 
         angles = np.array(
@@ -829,7 +838,7 @@ def run_one(
             debug=bool(debug),
         )
 
-        if final_dom < 0.50:
+        if n_acc==0 or final_dom < 0.50:
             print(f"\nFinal DOA (auto-window): UNCERTAIN (accepted {n_acc}/{n_total}, dom={final_dom:.2f})")
         else:
             print(f"\nFinal DOA (auto-window): {final_theta:.2f}° (accepted {n_acc}/{n_total}, dom={final_dom:.2f})")

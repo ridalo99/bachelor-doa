@@ -1,0 +1,26 @@
+python src/scripts/05_estimate_doa.py \
+  --wav \
+    audio/ref_30deg_take1.wav audio/ref_30deg_take2.wav \
+    audio/ref_60deg_take1.wav audio/ref_60deg_take2.wav audio/ref_60deg_take3.wav \
+    audio/ref_90deg_take1.wav audio/ref_90deg_take2.wav audio/ref_90deg_take3.wav \
+    audio/ref_120deg_take1.wav audio/ref_120deg_take2.wav audio/ref_120deg_take3.wav \
+    audio/ref_150deg_take1.wav audio/ref_150deg_take2.wav \
+    audio/ref_180deg_take1.wav \
+    audio/ref_270deg_take1.wav \
+    audio/ref_300deg_take1.wav audio/ref_300deg_take2.wav audio/ref_300deg_take3.wav \
+  --auto-window \
+  --auto-window-topk 1 \
+  --auto-window-len 0.30 \
+  --auto-window-hop 0.02 \
+  --auto-window-expand 0.12 \
+  --auto-window-min-gap 0.35 \
+  --bandpass 700 5000 \
+  --win-s 0.08 \
+  --hop-s 0.03 \
+  --srp-subband 16 \
+  --agg mode \
+  --ambig-eps 0.05 \
+  --auto-dom-min 0.60 \
+  --event-min-conf 0.015 \
+  --event-min-dom 0.40 \
+  --debug

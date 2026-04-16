@@ -1,0 +1,368 @@
+===== audio/ref_30deg_take1.wav =====
+
+=== audio/ref_30deg_take1.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.86-3.16s rms=0.001657 expanded 2.74-3.28s
+  t=2.88s -> theta=45.0° raw=45.0° conf=0.1062
+  t=3.00s -> theta=135.0° raw=135.0° conf=0.0973
+  t=3.03s -> theta=135.0° raw=135.0° conf=0.0780
+  t=3.15s -> theta=89.0° raw=89.0° conf=0.0747
+  t=2.97s -> theta=90.0° raw=90.0° conf=0.0704
+  t=3.06s -> theta=315.0° raw=315.0° conf=0.0704
+  onset_probe: theta=135.00° conf=0.0634
+  music_fallback: theta=12.00° sharpness=0.0128
+  music_top2=[(12.0°, 109.1111), (11.0°, 107.7151)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.65
+  srp_dom_ratio_pre_fallback=0.34 need_music=True
+  dom_ratio=0.65 best_conf=0.1062 event_theta=12.00°
+
+Final DOA (auto-window): 12.00° (accepted 1/1, dom=0.65)
+===== audio/ref_30deg_take2.wav =====
+
+=== audio/ref_30deg_take2.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.76-3.06s rms=0.001648 expanded 2.64-3.18s
+  t=2.81s -> theta=135.0° raw=135.0° conf=0.1791
+  t=2.90s -> theta=135.0° raw=135.0° conf=0.1533
+  t=2.78s -> theta=135.0° raw=135.0° conf=0.1259
+  t=2.84s -> theta=225.0° raw=225.0° conf=0.0883
+  t=3.08s -> theta=91.0° raw=91.0° conf=0.0810
+  t=3.05s -> theta=0.0° raw=0.0° conf=0.0728
+  onset_probe: theta=0.00° conf=0.0320
+  music_fallback: theta=12.00° sharpness=0.0093
+  music_top2=[(12.0°, 103.2791), (11.0°, 102.3205)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.64
+  srp_dom_ratio_pre_fallback=0.65 need_music=True
+  dom_ratio=0.64 best_conf=0.1791 event_theta=12.00°
+
+Final DOA (auto-window): 12.00° (accepted 1/1, dom=0.64)
+===== audio/ref_60deg_take1.wav =====
+
+=== audio/ref_60deg_take1.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.26-2.56s rms=0.001740 expanded 2.14-2.68s
+  t=2.55s -> theta=315.0° raw=315.0° conf=0.1370
+  t=2.37s -> theta=180.0° raw=180.0° conf=0.0853
+  t=2.34s -> theta=45.0° raw=45.0° conf=0.0841
+  t=2.40s -> theta=135.0° raw=135.0° conf=0.0746
+  t=2.46s -> theta=271.0° raw=271.0° conf=0.0688
+  t=2.31s -> theta=225.0° raw=225.0° conf=0.0555
+  onset_probe: theta=136.00° conf=0.0852
+  music_fallback: theta=37.00° sharpness=0.0240
+  music_top2=[(37.0°, 56.4324), (38.0°, 55.0782)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.70
+  srp_dom_ratio_pre_fallback=0.27 need_music=True
+  dom_ratio=0.70 best_conf=0.1370 event_theta=37.00°
+
+Final DOA (auto-window): 37.00° (accepted 1/1, dom=0.70)
+===== audio/ref_60deg_take2.wav =====
+
+=== audio/ref_60deg_take2.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.60-2.90s rms=0.001749 expanded 2.48-3.02s
+  t=2.56s -> theta=225.0° raw=225.0° conf=0.1987
+  t=2.86s -> theta=135.0° raw=135.0° conf=0.1262
+  t=2.68s -> theta=135.0° raw=135.0° conf=0.0495
+  t=2.71s -> theta=92.0° raw=92.0° conf=0.0437
+  t=2.80s -> theta=270.0° raw=270.0° conf=0.0373
+  t=2.65s -> theta=225.0° raw=225.0° conf=0.0365
+  onset_probe: theta=45.00° conf=0.1239
+  music_fallback: theta=38.00° sharpness=0.0221
+  music_top2=[(38.0°, 89.9728), (37.0°, 87.9882)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.69
+  srp_dom_ratio_pre_fallback=0.61 need_music=True
+  dom_ratio=0.69 best_conf=0.1987 event_theta=38.00°
+
+Final DOA (auto-window): 38.00° (accepted 1/1, dom=0.69)
+===== audio/ref_60deg_take3.wav =====
+
+=== audio/ref_60deg_take3.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.28-2.58s rms=0.001741 expanded 2.16-2.70s
+  t=2.24s -> theta=225.0° raw=225.0° conf=0.1539
+  t=2.39s -> theta=45.0° raw=45.0° conf=0.1373
+  t=2.42s -> theta=88.0° raw=88.0° conf=0.1042
+  t=2.45s -> theta=180.0° raw=180.0° conf=0.0504
+  t=2.48s -> theta=180.0° raw=180.0° conf=0.0426
+  t=2.54s -> theta=91.0° raw=91.0° conf=0.0399
+  onset_probe: theta=44.00° conf=0.1236
+  music_fallback: theta=38.00° sharpness=0.0362
+  music_top2=[(38.0°, 84.7345), (37.0°, 81.6644)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.74
+  srp_dom_ratio_pre_fallback=0.35 need_music=True
+  dom_ratio=0.74 best_conf=0.1539 event_theta=38.00°
+
+Final DOA (auto-window): 38.00° (accepted 1/1, dom=0.74)
+===== audio/ref_90deg_take1.wav =====
+
+=== audio/ref_90deg_take1.wav ===
+Model: far-field (plane-wave)
+
+[auto-event 1] window 2.74-3.04s rms=0.001916 expanded 2.62-3.16s
+  t=3.06s -> theta=90.0° raw=90.0° conf=0.1938
+  t=3.00s -> theta=89.0° raw=89.0° conf=0.1757
+  t=2.79s -> theta=225.0° raw=225.0° conf=0.1202
+  t=2.85s -> theta=89.0° raw=89.0° conf=0.1152
+  t=2.94s -> theta=88.0° raw=88.0° conf=0.1045
+  t=3.03s -> theta=90.0° raw=90.0° conf=0.0937
+  srp_dom_ratio_pre_fallback=0.84 need_music=False
+  dom_ratio=0.84 best_conf=0.1938 event_theta=90.00°
+
+Final DOA (auto-window): 90.00° (accepted 1/1, dom=0.84)
+===== audio/ref_90deg_take2.wav =====
+
+=== audio/ref_90deg_take2.wav ===
+Model: far-field (plane-wave)
+
+[auto-event 1] window 3.04-3.34s rms=0.001953 expanded 2.92-3.46s
+  t=3.09s -> theta=89.0° raw=89.0° conf=0.1809
+  t=3.21s -> theta=90.0° raw=90.0° conf=0.1511
+  t=3.18s -> theta=90.0° raw=90.0° conf=0.1123
+  t=3.27s -> theta=90.0° raw=90.0° conf=0.1085
+  t=3.24s -> theta=90.0° raw=90.0° conf=0.0957
+  t=3.33s -> theta=90.0° raw=90.0° conf=0.0946
+  srp_dom_ratio_pre_fallback=0.91 need_music=False
+  dom_ratio=0.91 best_conf=0.1809 event_theta=89.00°
+
+Final DOA (auto-window): 89.00° (accepted 1/1, dom=0.91)
+===== audio/ref_90deg_take3.wav =====
+
+=== audio/ref_90deg_take3.wav ===
+Model: far-field (plane-wave)
+
+[auto-event 1] window 2.38-2.68s rms=0.001939 expanded 2.26-2.80s
+  t=2.58s -> theta=91.0° raw=91.0° conf=0.2271
+  t=2.64s -> theta=90.0° raw=90.0° conf=0.1877
+  t=2.61s -> theta=90.0° raw=90.0° conf=0.1493
+  t=2.43s -> theta=90.0° raw=90.0° conf=0.1442
+  t=2.49s -> theta=90.0° raw=90.0° conf=0.1354
+  t=2.70s -> theta=90.0° raw=90.0° conf=0.0781
+  srp_dom_ratio_pre_fallback=0.93 need_music=False
+  dom_ratio=0.93 best_conf=0.2271 event_theta=91.00°
+
+Final DOA (auto-window): 91.00° (accepted 1/1, dom=0.93)
+===== audio/ref_120deg_take1.wav =====
+
+=== audio/ref_120deg_take1.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.84-3.14s rms=0.001647 expanded 2.72-3.26s
+  t=3.01s -> theta=2.0° raw=2.0° conf=0.0964
+  t=3.04s -> theta=315.0° raw=315.0° conf=0.0959
+  t=2.86s -> theta=315.0° raw=315.0° conf=0.0565
+  t=3.10s -> theta=315.0° raw=315.0° conf=0.0563
+  t=3.13s -> theta=315.0° raw=315.0° conf=0.0502
+  t=2.92s -> theta=359.0° raw=359.0° conf=0.0306
+  onset_probe: theta=225.00° conf=0.1461
+  onset_fallback_applied=True
+  music_fallback: theta=120.00° sharpness=0.0305
+  music_top2=[(120.0°, 54.2149), (121.0°, 52.5602)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.73
+  srp_dom_ratio_pre_fallback=0.73 need_music=True
+  dom_ratio=0.73 best_conf=0.1461 event_theta=120.00°
+
+Final DOA (auto-window): 120.00° (accepted 1/1, dom=0.73)
+===== audio/ref_120deg_take2.wav =====
+
+=== audio/ref_120deg_take2.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.44-2.74s rms=0.001633 expanded 2.32-2.86s
+  t=2.40s -> theta=315.0° raw=315.0° conf=0.1106
+  t=2.64s -> theta=358.0° raw=358.0° conf=0.0875
+  t=2.73s -> theta=270.0° raw=270.0° conf=0.0697
+  t=2.61s -> theta=0.0° raw=0.0° conf=0.0591
+  t=2.70s -> theta=270.0° raw=270.0° conf=0.0579
+  t=2.55s -> theta=45.0° raw=45.0° conf=0.0468
+  onset_probe: theta=269.00° conf=0.0072
+  music_fallback: theta=120.00° sharpness=0.0262
+  music_top2=[(120.0°, 63.0288), (121.0°, 61.3745)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.70
+  srp_dom_ratio_pre_fallback=0.38 need_music=True
+  dom_ratio=0.70 best_conf=0.1106 event_theta=120.00°
+
+Final DOA (auto-window): 120.00° (accepted 1/1, dom=0.70)
+===== audio/ref_120deg_take3.wav =====
+
+=== audio/ref_120deg_take3.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.42-2.72s rms=0.001657 expanded 2.30-2.84s
+  t=2.41s -> theta=315.0° raw=315.0° conf=0.2123
+  t=2.44s -> theta=225.0° raw=225.0° conf=0.1125
+  t=2.59s -> theta=225.0° raw=225.0° conf=0.0947
+  t=2.68s -> theta=314.0° raw=314.0° conf=0.0908
+  t=2.50s -> theta=358.0° raw=358.0° conf=0.0371
+  t=2.47s -> theta=270.0° raw=270.0° conf=0.0363
+  onset_probe: theta=0.00° conf=0.0230
+  music_fallback: theta=120.00° sharpness=0.0272
+  music_top2=[(120.0°, 62.0507), (121.0°, 60.3637)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.71
+  srp_dom_ratio_pre_fallback=0.59 need_music=True
+  dom_ratio=0.71 best_conf=0.2123 event_theta=120.00°
+
+Final DOA (auto-window): 120.00° (accepted 1/1, dom=0.71)
+===== audio/ref_150deg_take1.wav =====
+
+=== audio/ref_150deg_take1.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.38-2.68s rms=0.001679 expanded 2.26-2.80s
+  t=2.34s -> theta=225.0° raw=225.0° conf=0.1619
+  t=2.40s -> theta=315.0° raw=315.0° conf=0.1381
+  t=2.64s -> theta=135.0° raw=135.0° conf=0.1087
+  t=2.46s -> theta=135.0° raw=135.0° conf=0.1027
+  t=2.37s -> theta=225.0° raw=225.0° conf=0.0984
+  t=2.55s -> theta=90.0° raw=90.0° conf=0.0901
+  onset_probe: theta=315.00° conf=0.0668
+  music_fallback: theta=144.00° sharpness=0.0169
+  music_top2=[(144.0°, 61.4544), (145.0°, 60.4152)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.67
+  srp_dom_ratio_pre_fallback=0.42 need_music=True
+  dom_ratio=0.67 best_conf=0.1619 event_theta=144.00°
+
+Final DOA (auto-window): 144.00° (accepted 1/1, dom=0.67)
+===== audio/ref_150deg_take2.wav =====
+
+=== audio/ref_150deg_take2.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.60-2.90s rms=0.001696 expanded 2.48-3.02s
+  t=2.65s -> theta=134.0° raw=134.0° conf=0.0930
+  t=2.62s -> theta=315.0° raw=315.0° conf=0.0829
+  t=2.56s -> theta=270.0° raw=270.0° conf=0.0630
+  t=2.83s -> theta=0.0° raw=0.0° conf=0.0399
+  t=2.80s -> theta=90.0° raw=90.0° conf=0.0364
+  t=2.74s -> theta=90.0° raw=90.0° conf=0.0323
+  onset_probe: theta=224.00° conf=0.1955
+  onset_fallback_applied=True
+  music_fallback: theta=144.00° sharpness=0.0338
+  music_top2=[(144.0°, 60.1804), (145.0°, 58.1455)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.74
+  srp_dom_ratio_pre_fallback=0.39 need_music=True
+  dom_ratio=0.74 best_conf=0.1955 event_theta=144.00°
+
+Final DOA (auto-window): 144.00° (accepted 1/1, dom=0.74)
+===== audio/ref_180deg_take1.wav =====
+
+=== audio/ref_180deg_take1.wav ===
+Model: far-field (plane-wave)
+
+[auto-event 1] window 2.08-2.38s rms=0.001976 expanded 1.96-2.50s
+  t=2.34s -> theta=179.0° raw=179.0° conf=0.1696
+  t=2.37s -> theta=180.0° raw=180.0° conf=0.1028
+  t=2.25s -> theta=180.0° raw=180.0° conf=0.0953
+  t=2.31s -> theta=180.0° raw=180.0° conf=0.0864
+  t=2.10s -> theta=180.0° raw=180.0° conf=0.0741
+  t=2.40s -> theta=45.0° raw=45.0° conf=0.0594
+  srp_dom_ratio_pre_fallback=0.91 need_music=False
+  dom_ratio=0.91 best_conf=0.1696 event_theta=179.00°
+
+Final DOA (auto-window): 179.00° (accepted 1/1, dom=0.91)
+===== audio/ref_270deg_take1.wav =====
+
+=== audio/ref_270deg_take1.wav ===
+Model: far-field (plane-wave)
+
+[auto-event 1] window 2.52-2.82s rms=0.001900 expanded 2.40-2.94s
+  t=2.57s -> theta=269.0° raw=269.0° conf=0.2251
+  t=2.51s -> theta=225.0° raw=225.0° conf=0.1708
+  t=2.66s -> theta=269.0° raw=269.0° conf=0.1683
+  t=2.81s -> theta=268.0° raw=268.0° conf=0.1558
+  t=2.75s -> theta=270.0° raw=270.0° conf=0.1432
+  t=2.72s -> theta=270.0° raw=270.0° conf=0.1241
+  srp_dom_ratio_pre_fallback=0.75 need_music=False
+  dom_ratio=0.75 best_conf=0.2251 event_theta=269.00°
+
+Final DOA (auto-window): 269.00° (accepted 1/1, dom=0.75)
+===== audio/ref_300deg_take1.wav =====
+
+=== audio/ref_300deg_take1.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.98-3.28s rms=0.001678 expanded 2.86-3.40s
+  t=3.00s -> theta=135.0° raw=135.0° conf=0.2107
+  t=3.30s -> theta=135.0° raw=135.0° conf=0.1692
+  t=3.06s -> theta=179.0° raw=179.0° conf=0.1341
+  t=3.12s -> theta=90.0° raw=90.0° conf=0.0747
+  t=3.03s -> theta=45.0° raw=45.0° conf=0.0730
+  t=3.27s -> theta=89.0° raw=89.0° conf=0.0416
+  onset_probe: theta=180.00° conf=0.0460
+  music_fallback: theta=303.00° sharpness=0.0751
+  music_top2=[(303.0°, 135.6126), (302.0°, 125.4236)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.90
+  srp_dom_ratio_pre_fallback=0.57 need_music=True
+  dom_ratio=0.90 best_conf=0.2107 event_theta=303.00°
+
+Final DOA (auto-window): 303.00° (accepted 1/1, dom=0.90)
+===== audio/ref_300deg_take2.wav =====
+
+=== audio/ref_300deg_take2.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.60-2.90s rms=0.001679 expanded 2.48-3.02s
+  t=2.62s -> theta=135.0° raw=135.0° conf=0.1359
+  t=2.74s -> theta=90.0° raw=90.0° conf=0.0655
+  t=2.92s -> theta=45.0° raw=45.0° conf=0.0547
+  t=2.56s -> theta=89.0° raw=89.0° conf=0.0425
+  t=2.68s -> theta=180.0° raw=180.0° conf=0.0424
+  t=2.83s -> theta=359.0° raw=359.0° conf=0.0341
+  onset_probe: theta=135.00° conf=0.1003
+  music_fallback: theta=303.00° sharpness=0.0688
+  music_top2=[(303.0°, 136.3887), (302.0°, 127.0044)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.88
+  srp_dom_ratio_pre_fallback=0.53 need_music=True
+  dom_ratio=0.88 best_conf=0.1359 event_theta=303.00°
+
+Final DOA (auto-window): 303.00° (accepted 1/1, dom=0.88)
+===== audio/ref_300deg_take3.wav =====
+
+=== audio/ref_300deg_take3.wav ===
+Model: far-field (plane-wave)
+  music_accept_threshold=0.015
+
+[auto-event 1] window 2.56-2.86s rms=0.001681 expanded 2.44-2.98s
+  t=2.55s -> theta=225.0° raw=225.0° conf=0.1791
+  t=2.67s -> theta=89.0° raw=89.0° conf=0.0985
+  t=2.58s -> theta=89.0° raw=89.0° conf=0.0806
+  t=2.61s -> theta=135.0° raw=135.0° conf=0.0759
+  t=2.70s -> theta=0.0° raw=0.0° conf=0.0667
+  t=2.76s -> theta=359.0° raw=359.0° conf=0.0582
+  onset_probe: theta=0.00° conf=0.0243
+  music_fallback: theta=303.00° sharpness=0.0725
+  music_top2=[(303.0°, 109.1573), (304.0°, 101.2441)]
+  music_fallback_applied=True
+  dom_ratio_promoted_from_music=0.89
+  srp_dom_ratio_pre_fallback=0.29 need_music=True
+  dom_ratio=0.89 best_conf=0.1791 event_theta=303.00°
+
+Final DOA (auto-window): 303.00° (accepted 1/1, dom=0.89)

@@ -1,0 +1,38 @@
+{
+  "kind": "chirp_piecewise_linear_v1",
+  "refs": [
+    {
+      "known_deg": 30.0,
+      "raw_deg": 12.0
+    },
+    {
+      "known_deg": 60.0,
+      "raw_deg": 38.0
+    },
+    {
+      "known_deg": 90.0,
+      "raw_deg": 87.0
+    },
+    {
+      "known_deg": 120.0,
+      "raw_deg": 120.0
+    },
+    {
+      "known_deg": 150.0,
+      "raw_deg": 144.0
+    },
+    {
+      "known_deg": 180.0,
+      "raw_deg": 176.0
+    },
+    {
+      "known_deg": 270.0,
+      "raw_deg": 268.0
+    },
+    {
+      "known_deg": 300.0,
+      "raw_deg": 303.0
+    }
+  ],
+  "notes": "Apply only to chirp-compressed path, not to horn/outdoor pipeline."
+}
